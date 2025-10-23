@@ -1,0 +1,54 @@
+body{
+    background-color: whitesmoke;
+}
+
+ul {
+    margin: 20px;
+    padding: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+li {
+    background-color: white;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-width: 250px;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 5px 5px rgba(0, 0, 0, 0.185);
+}
+
+img {
+    margin: 5px;
+    border-radius: 15px;
+    border: 5px rgb(169, 61, 50) solid;
+}
+
+span {
+    font-size: 20px;
+    font-family: 'BitCount Grid Single';
+}
+
+h1 {
+    font-family: 'BitCount Grid Single';
+    font-size: 50px; 
+}
+
+li:hover {
+    transform: translateY(-20px);
+    transition: transform 0.2s ease-in-out;
+    background-color: gold;
+    box-shadow: none;
+    cursor:pointer;
+}
+
+li:hover > img {
+    border-color: white;
+    border-radius: 100%;
+    transition: border-radius 5s ease-in-out;
+    transition: border-color 0.2s ease-in-out;
+}
